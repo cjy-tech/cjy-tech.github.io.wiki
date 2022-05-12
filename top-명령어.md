@@ -5,6 +5,12 @@
 `up`:  가동 중 35일째 22시간 22분  
 `users`: 4명의 사용자가 접속 중  
 `load average` :  0.06 , 0.15, 0.14 > CPU 부하율. 좌측부터 1분, 5분, 15분 평균을 측정.
+- load average 부하 판단
+  - cpu 코어 수에 따라서 기준이 다름
+  - cpu 가 1개일 때, load average 가 1 이라면 1개 코어가 100%로 일하고 있다.
+  - 1 미만이라면 원할하게 처리하고 있다는 뜻. 0.6 이라면 40%정도 여유가 있음
+  - cpu가 2개라면 기준이 2라고 생각하면 된다.
+- CPU 코어수는 어떻게? `/proc/cpuinfo | grep name | wc -l`
 
 프로세스 정보  
 ![image](https://user-images.githubusercontent.com/33619494/167966771-d91d0e5d-1caf-4699-9e94-0f02d8d1318c.png)
